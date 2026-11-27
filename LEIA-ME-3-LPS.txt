@@ -1,0 +1,66 @@
+LANDING PAGES — DR. ROGER SHIOMI (3 VERSÕES)
+==============================================
+
+Esta pasta contém 3 landing pages estáticas (HTML + CSS + JS puros,
+sem framework, sem build), cada uma com uma copy voltada a um público
+diferente, mas com a mesma identidade visual.
+
+PASTAS
+------
+roger-shiomi-convenio/          → Foco: convênio, agilidade para definir/assumir o tratamento
+roger-shiomi-acompanhamento/    → Foco: acompanhamento particular complementar ao convênio
+roger-shiomi-pos-tratamento/    → Foco: seguimento pós-tratamento e qualidade de vida
+
+Cada pasta é 100% independente (tem sua própria cópia de css/, js/ e
+assets/), então pode subir qualquer uma delas sozinha, sem depender
+das outras.
+
+ESTRUTURA DE CADA PASTA
+-------------------------
+index.html          → página principal (abrir este arquivo no navegador)
+css/styles.css       → estilo visual (idêntico nas 3 páginas)
+js/script.js         → FAQ e botões de WhatsApp
+assets/logo-mark.png → logo (fundo transparente)
+assets/fotos/        → fotos usadas na página
+assets/fonts/        → (vazia) — ver "FONTE" abaixo
+
+COMO SUBIR EM OUTRA FERRAMENTA
+--------------------------------
+Envie a pasta inteira de cada LP (mantendo a estrutura interna) para o
+serviço de hospedagem escolhido:
+- Hospedagem estática (Netlify, Vercel, Cloudflare Pages, GitHub Pages):
+  arraste a pasta ou conecte o repositório; não precisa de build.
+- Hospedagem tradicional (cPanel, FTP): copie a pasta para a pasta
+  pública do domínio/subdomínio de cada campanha.
+- WordPress ou outro CMS: normalmente é preciso recriar a página no
+  construtor de páginas, usando este HTML/CSS como referência.
+
+Se cada LP for publicada em uma URL diferente (ex: /convenio,
+/acompanhamento, /pos-tratamento), lembre de ajustar os links
+"canonical" e "og:url" no <head> de cada index.html para a URL real.
+
+FONTE (IMPORTANTE)
+-------------------
+A identidade visual usa a fonte "Tisa Sans Pro" (comercial). Os
+arquivos da fonte NÃO estão incluídos porque a licença não foi
+fornecida. As páginas usam uma fonte do sistema como substituta
+enquanto isso.
+
+Se vocês tiverem a licença, peça os arquivos .woff2 (Regular, Medium
+e Bold) e coloque-os em assets/fonts/ de CADA pasta, com estes nomes:
+  assets/fonts/TisaSansPro-Regular.woff2
+  assets/fonts/TisaSansPro-Medium.woff2
+  assets/fonts/TisaSansPro-Bold.woff2
+O CSS já está pronto para carregá-los automaticamente.
+
+WHATSAPP
+--------
+O número usado em todos os botões é 5541991970817, definido em
+js/script.js (variável WHATSAPP_NUMBER) de cada pasta — troque ali se
+precisar. As mensagens pré-preenchidas de cada botão já são
+específicas para o contexto de cada LP.
+
+CÓDIGO-FONTE COMPLETO / HISTÓRICO
+-----------------------------------
+O histórico completo de versões está no repositório Git do projeto
+(branch claude/eloquent-cori-wfgij1).
