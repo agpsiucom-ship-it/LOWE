@@ -286,7 +286,6 @@ strong { font-weight: 700; color: inherit; }
 .section-dark-1 { background: var(--color-dark-1); color: var(--color-dark-text); }
 .section-dark-2 { background: var(--color-dark-2); color: var(--color-dark-text); }
 .section-dark-1 h2, .section-dark-2 h2 { color: var(--color-primary-dark); }
-.section-formacao { background: var(--color-bg-alt); }
 
 .section-head {
   max-width: 700px;
@@ -359,6 +358,34 @@ strong { font-weight: 700; color: inherit; }
 .box-card p { color: var(--color-dark-text-muted); font-size: 0.93rem; margin: 0; }
 .box-card p strong { color: var(--color-dark-text); }
 
+/* Reviews (real Google ratings) */
+.reviews-grid { align-items: stretch; }
+.review-card { display: flex; flex-direction: column; text-align: left; }
+.review-stars { color: #f0a63b; font-size: 1rem; letter-spacing: 2px; margin-bottom: 14px; }
+.review-quote {
+  color: var(--color-dark-text);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  margin: 0 0 22px;
+  flex-grow: 1;
+}
+.review-author { display: flex; align-items: center; gap: 12px; margin-top: auto; }
+.review-avatar {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.review-name { margin: 0; font-weight: 600; color: var(--color-primary-dark); font-size: 0.93rem; }
+.review-source { margin: 0; color: var(--color-dark-text-muted); font-size: 0.8rem; }
+
 .section-cta { text-align: center; margin-top: 44px; }
 
 /* Checklist grid (dark checkmark + divider pattern) */
@@ -416,26 +443,33 @@ strong { font-weight: 700; color: inherit; }
 .about-copy p { color: var(--color-dark-text-muted); font-size: 1.05rem; }
 .about-copy p strong { color: var(--color-primary-dark); }
 
-/* Formação grid */
-.formacao-grid { max-width: 880px; margin: 0 auto; }
-.formacao-card {
-  background: var(--color-bg);
-  border-radius: var(--radius-md);
-  padding: 26px 26px 26px 46px;
-  position: relative;
-  box-shadow: var(--shadow-sm);
+/* Formação — merged into the "Quem sou eu" bio as a compact list */
+.formacao-list {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 20px 0 0;
+  border-top: 1px solid var(--color-dark-border);
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
 }
-.formacao-dot {
+.formacao-list li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 0.95rem;
+  color: var(--color-dark-text-muted);
+}
+.formacao-list li::before {
+  content: "";
   position: absolute;
-  left: 22px;
-  top: 32px;
-  width: 8px;
-  height: 8px;
+  left: 0;
+  top: 7px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
   background: var(--color-primary);
 }
-.formacao-card p { margin: 0; font-size: 1rem; color: var(--color-text); }
-.formacao-card p strong { color: var(--color-primary-dark); }
+.formacao-list li strong { color: var(--color-primary-dark); }
 
 /* Locations */
 .location-card { text-align: left; }
